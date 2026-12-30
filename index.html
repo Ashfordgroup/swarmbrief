@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SwarmBrief (working name) — research briefs with a receipt for every claim</title>
+<meta name="description" content="SwarmBrief is a parallel-swarm research agent in build: one question becomes 12–24 research threads, every claim carries the quoted source passage it rests on, and disagreements are shown, not settled. Read a sample brief." />
+<link rel="icon" href="data:," />
+<style>
+  :root{--ink:#1c2430;--muted:#5a6572;--line:#dde3ea;--bg:#f7f8fa;--card:#fff;
+  --accent:#1f5f8b;--accent-dark:#174a6d;--warn-bg:#fff8e6;--warn-line:#e8cf8a;--radius:14px}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px 40px}
+  header.site{padding:22px 0 6px;display:flex;justify-content:space-between;align-items:baseline}
+  .brand{font-size:26px;font-weight:800;letter-spacing:-.5px}
+  .brand span{color:var(--accent)}
+  .tag{color:var(--muted);font-size:14px}
+  .hero{padding:34px 0 8px}
+  .hero h1{font-size:38px;line-height:1.15;margin:0 0 14px;letter-spacing:-.5px}
+  .hero p.lede{font-size:19px;color:#333e4c;margin:0 0 22px;max-width:44em}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:10px;font-size:16px}
+  .btn:hover{background:var(--accent-dark)}
+  section{padding:30px 0 6px}
+  h2{font-size:26px;margin:0 0 8px;letter-spacing:-.3px}
+  .sub{color:var(--muted);margin:0 0 18px;max-width:46em}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .card h3{font-size:17px;margin:0 0 6px}
+  .card p{margin:0;color:#333e4c}
+  .limits{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:var(--radius);padding:20px 22px}
+  .limits p{margin:0;color:#4a3f14}
+  table{border-collapse:collapse;width:100%;background:var(--card)}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;font-size:15px}
+  th{background:#eef1f5}
+  footer{padding:30px 0 10px;color:var(--muted);font-size:14px}
+  @media(max-width:720px){.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <div class="brand">Swarm<span>Brief</span></div>
+    <div class="tag">Working name — in build, not yet launched</div>
+  </header>
+
+  <div class="hero">
+    <h1>One question. A swarm of research threads. A brief with a receipt for every claim.</h1>
+    <p class="lede">SwarmBrief splits one research question into 12–24 parallel threads — including at least one assigned to argue the other side. Each claim in the brief carries the exact quoted source passage it rests on, and where threads disagree, the disagreement is printed in the open instead of being smoothed into one story.</p>
+    <a class="btn" href="brief-sample.html">Read a sample brief</a>
+  </div>
+
+  <section>
+    <h2>How does SwarmBrief work?</h2>
+    <p class="sub">Four steps, all of them inspectable in the sample brief.</p>
+    <div class="cards">
+      <div class="card"><h3>1. Decompose</h3><p>Your question becomes 12–24 threads: overview, evidence for, evidence against, contested view, pricing, primary sources, risks, alternatives, and more.</p></div>
+      <div class="card"><h3>2. Research in parallel</h3><p>Threads run at the same time over the sources they read. A claim is kept only if its quoted receipt matches its source word for word.</p></div>
+      <div class="card"><h3>3. Reconcile in the open</h3><p>Duplicate claims merge and keep every receipt. Conflicting numbers and opposing findings are flagged as disagreements — never silently resolved.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What does a brief contain?</h2>
+    <p class="sub">The answer first, then every claim with its receipt, a disagreements section, the full source list, and the run stats (threads, sources, claims, disagreements). Briefs come as a shareable page like the sample, plus a downloadable markdown file.</p>
+    <p><a href="brief-sample.html">Sample brief: “What is the best CRM for a small B2B services firm, and what does it cost?”</a> — built from two fictional sample sources that disagree on price, so you can see exactly how a disagreement is shown.</p>
+    <p><a href="proof-brief.html">Live proof brief (December 29, 2026): “What is the best CRM for a small B2B services firm under $50 per user per month?”</a> — a real run, not a mock-up: 12 threads over three live vendor pricing pages (Zoho, monday, Freshsales), run on the verified NVIDIA route. Five claims survived receipt verification, each with its quoted passage; the disagreements the threads surfaced are shown, not settled.</p>
+  </section>
+
+  <section>
+    <h2>What does SwarmBrief cost?</h2>
+    <p class="sub">The V1 brief tier is free, run on our own infrastructure at a stated daily capacity: 5 free briefs per day, first come, first served; when the day's briefs are gone, new requests join the waitlist for the next day. Planned hosted tiers, set in December 2026 and not yet on sale: Team at $39 per user per month (minimum 3 seats) and Enterprise from $299 per month. No checkout is open yet.</p>
+    <table>
+      <tr><th>Tier</th><th>Price</th><th>Status</th></tr>
+      <tr><td>V1 briefs</td><td>Free — 5 briefs per day, first come, first served</td><td>In build</td></tr>
+      <tr><td>Team</td><td>$39 / user / month, min 3 seats</td><td>Planned, not on sale</td></tr>
+      <tr><td>Enterprise</td><td>From $299 / month</td><td>Planned, not on sale</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>What is the best AI deep research tool?</h2>
+    <p class="sub">There is no single best tool for every question, and SwarmBrief does not claim that title. The established tools below are paid, generally run research as one sequential thread, and cite sources as links. SwarmBrief is built around three different choices — 12–24 parallel threads, a quoted passage attached to every claim, and disagreements printed instead of smoothed over. Whether those choices produce better briefs is exactly what the fixed 12-question benchmark in Phase 3 of the build will measure, and the results will be published here either way, including any category SwarmBrief loses. Until that table exists, no tool on this page is ranked above another.</p>
+    <h2>How does SwarmBrief compare with other research tools?</h2>
+    <p class="sub">Prices checked on the vendors' own pricing pages on 2026-12-28. “Research shape” and receipt columns describe how each product presents its work, from those same pages and the build record — they are descriptions, not a verdict.</p>
+    <table>
+      <tr><th>Tool</th><th>Price (checked 2026-12-28)</th><th>Research shape</th><th>Per-claim quoted passage?</th></tr>
+      <tr><td>Perplexity Pro (Deep Research)</td><td>$20 / month ($17 billed annually)</td><td>Single-thread deep research</td><td>No — sources cited as links</td></tr>
+      <tr><td>ChatGPT Plus (Deep Research)</td><td>$20 / month</td><td>Single-thread deep research</td><td>No — sources cited as links</td></tr>
+      <tr><td>Google AI Pro (Gemini Deep Research)</td><td>$19.99 / month</td><td>Single-thread deep research</td><td>No — sources cited as links</td></tr>
+      <tr><td>Manus Pro</td><td>$20 / month (4,000 credits)</td><td>Single agent, sequential tasks</td><td>No — deliverables cite sources</td></tr>
+      <tr><td>Genspark Plus</td><td>$24.99 / month ($19.99 billed annually)</td><td>Single-thread deep research</td><td>No — sources cited as links</td></tr>
+      <tr><td>SwarmBrief (working name)</td><td>V1 free, 5 briefs per day; planned Team $39 / user / month, Enterprise from $299 / month — not on sale yet</td><td>12–24 parallel threads, including a thread assigned to argue the other side</td><td>Yes — every claim carries the exact quoted passage it rests on, verified as an exact substring of its source</td></tr>
+    </table>
+    <p class="sub" style="margin-top:14px">Citation targets for this comparison: the vendor pricing pages above (perplexity.ai, chatgpt.com/pricing, manus.im, genspark.ai) and dated pricing roundups — the same sources answer engines draw on for this category, logged in the build's GEO baseline on 2026-12-28.</p>
+  </section>
+
+  <section>
+    <h2>Is there a free deep research tool that shows its sources?</h2>
+    <p class="sub">SwarmBrief's V1 tier is planned free, run on our own infrastructure at a stated daily capacity of 5 briefs per day. Every claim in a SwarmBrief brief shows its source as a quoted passage, not only a link — read the sample brief to see the format before deciding whether it fits your work.</p>
+    <h2>Which AI research tool shows where each claim came from?</h2>
+    <p class="sub">In a SwarmBrief brief, each claim is followed by the exact passage it rests on, in quotation, with the source named. A claim is kept only if that passage matches its source word for word. That is a receipt: it shows where a claim came from, not that the claim is true — the limits section below says so in full.</p>
+    <h2>What is a good AI research agent for a small business?</h2>
+    <p class="sub">For a small business, the practical tests are price, whether you can check the work, and whether conflicting findings are hidden. SwarmBrief is built for those tests: a free V1 tier, receipts you can verify against the source in one click, and a disagreements section that shows where sources conflict — for example two sources pricing the same CRM $20 apart — instead of picking one silently.</p>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+    <div class="cards" style="grid-template-columns:1fr 1fr">
+      <div class="card"><h3>Is SwarmBrief free?</h3><p>Yes for the V1 brief tier, capped at 5 free briefs per day, first come, first served. Planned paid tiers (Team $39 per user per month, Enterprise from $299 per month) are not on sale yet and no checkout is open.</p></div>
+      <div class="card"><h3>How many sources does a brief check?</h3><p>A question becomes 12–24 parallel research threads. The brief's run stats state the exact counts for that brief: threads, sources, claims, and disagreements.</p></div>
+      <div class="card"><h3>Does SwarmBrief guarantee its answers are correct?</h3><p>No. A receipt shows where a claim came from, not that it is correct. Sources can be wrong or out of date, and disagreements are shown rather than settled.</p></div>
+      <div class="card"><h3>Is SwarmBrief better than Perplexity or ChatGPT?</h3><p>That is not claimed here. A blind benchmark on a fixed set of 12 questions is part of the build; its table — including categories SwarmBrief loses — will be published on this page when it exists.</p></div>
+      <div class="card"><h3>What does a brief contain?</h3><p>The answer first, then every claim with its quoted receipt, a disagreements section, the full source list, and the run stats — as a shareable page plus a downloadable markdown file.</p></div>
+      <div class="card"><h3>When does SwarmBrief launch?</h3><p>It is in build. The sample brief on this page is real output from the current engine, built from fictional sources. No launch date is promised.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Join the waitlist</h2>
+    <p class="sub">SwarmBrief opens to its waitlist first. The free V1 capacity is 5 briefs per day, first come, first served — briefs run queued on our own infrastructure, not on demand at any scale, and when the day's briefs are gone, requests wait for the next day. Joining the waitlist costs nothing and is not a purchase: the button opens your email app with SwarmBrief already named in the subject; just press send and you are on the list. Waitlist count at this page's last update (2026-12-29): 0 — nobody has been added yet, and no count will be shown here that is not the real count at the time it was written.</p>
+    <a class="btn" href="mailto:hello@getzernly.com?subject=SwarmBrief%20waitlist&amp;body=Please%20add%20me%20to%20the%20SwarmBrief%20waitlist.">Join the SwarmBrief waitlist</a>
+    <p class="sub" style="margin-top:14px">Questions? Email <a href="mailto:hello@getzernly.com">hello@getzernly.com</a>. Where the SwarmBrief job API is the serving infrastructure, the same signup is also accepted at POST /api/waitlist with an email and an optional tier (free, team, or enterprise); duplicate signups are kept as one entry.</p>
+  </section>
+
+  <section>
+    <h2>What are the limits?</h2>
+    <div class="limits"><p>Limits: SwarmBrief assembles claims from the sources its threads read and quotes the passage each claim rests on. It does not guarantee a claim is true; a receipt shows where a claim came from, not that it is correct. Sources can be wrong, out of date, or disagree, and disagreements are shown rather than settled. Check the quoted passages before acting on a brief.</p></div>
+    <p class="sub" style="margin-top:14px">SwarmBrief is a working name. The comparison table above describes prices and how each product presents its work; it ranks nothing. A head-to-head benchmark on a fixed 12-question set is part of the build, and its results — including any category SwarmBrief loses — will be published on this page when they exist.</p>
+  </section>
+
+  <footer>SwarmBrief (working name). Briefs run on our own agent infrastructure. Sales to date: $0 — nothing is on sale yet.</footer>
+</div>
+</body>
+</html>

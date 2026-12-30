@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Research brief: What is the best CRM for a small B2B services firm, and what does it cost? — SwarmBrief (working name)</title>
+<style>:root{--ink:#1c2430;--muted:#5a6572;--line:#dde3ea;--bg:#f7f8fa;--card:#fff;
+--accent:#1f5f8b;--accent-dark:#174a6d;--warn-bg:#fff8e6;--warn-line:#e8cf8a;--radius:14px}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px 40px}
+header.site{padding:22px 0 4px;display:flex;justify-content:space-between;align-items:baseline}
+.brand{font-size:24px;font-weight:800;letter-spacing:-.5px}
+.brand span{color:var(--accent)}
+.tag{color:var(--muted);font-size:14px}
+h1{font-size:30px;line-height:1.2;margin:18px 0 8px;letter-spacing:-.4px}
+h2{font-size:22px;margin:28px 0 8px;letter-spacing:-.3px}
+.meta{color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:12px 0}
+.claim{margin:0 0 6px}
+.model{color:var(--muted);font-size:13px}
+blockquote{border-left:3px solid var(--accent);margin:8px 0 4px;padding:2px 0 2px 12px;color:#333e4c;font-style:italic}
+.receipt-src{font-size:13px;color:var(--muted);font-style:normal}
+.disagree{border-left:3px solid #b3541e;padding:2px 0 2px 12px;margin:8px 0}
+.limits{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:var(--radius);padding:16px 20px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:10px;font-size:15px}
+.btn.secondary{background:#fff;color:var(--accent-dark);border:1.5px solid var(--accent)}
+a{color:var(--accent-dark)}
+ul{padding-left:20px}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><div class="brand">Swarm<span>Brief</span></div><div class="tag">working name — parallel-swarm research brief</div></header>
+<h1>Research brief: What is the best CRM for a small B2B services firm, and what does it cost?</h1>
+<p class="meta">Run: 13 threads, 2 sources, 5 claims, 2 disagreements.</p>
+<p><a class="btn" href="brief-sample.md" download>Download this brief (.md)</a></p>
+<h2>Answer first</h2>
+<ul>
+<li>The best CRM for a small B2B services firm costs $29 per user each month according to the guide.</li>
+<li>The best CRM for a small B2B services firm costs $49 per user each month in the review.</li>
+<li>Small B2B services firms increased CRM spending last year as pipelines grew larger.</li>
+</ul>
+<h2>Claims with receipts</h2>
+<div class="card">
+<p class="claim">The best CRM for a small B2B services firm costs $29 per user each month according to the guide.</p>
+<p class="model">Model: deterministic-extractor (provided sources, no model called)</p>
+<blockquote>The best CRM for a small B2B services firm costs $29 per user each month according to the guide.<span class="receipt-src"> — Receipt (CRM Guide (sample source), thread T01)</span></blockquote>
+</div>
+<div class="card">
+<p class="claim">The best CRM for a small B2B services firm costs $49 per user each month in the review.</p>
+<p class="model">Model: deterministic-extractor (provided sources, no model called)</p>
+<blockquote>The best CRM for a small B2B services firm costs $49 per user each month in the review.<span class="receipt-src"> — Receipt (Pricing Review (sample source), thread T01)</span></blockquote>
+</div>
+<div class="card">
+<p class="claim">Small B2B services firms increased CRM spending last year as pipelines grew larger.</p>
+<p class="model">Model: deterministic-extractor (provided sources, no model called)</p>
+<blockquote>Small B2B services firms increased CRM spending last year as pipelines grew larger.<span class="receipt-src"> — Receipt (CRM Guide (sample source), thread T01)</span></blockquote>
+</div>
+<div class="card">
+<p class="claim">A CRM helps a small services firm track deals and follow ups in one place.</p>
+<p class="model">Model: deterministic-extractor (provided sources, no model called)</p>
+<blockquote>A CRM helps a small services firm track deals and follow ups in one place.<span class="receipt-src"> — Receipt (CRM Guide (sample source), thread T01)</span></blockquote>
+</div>
+<div class="card">
+<p class="claim">Small B2B services firms decreased CRM spending last year as budgets tightened further.</p>
+<p class="model">Model: deterministic-extractor (provided sources, no model called)</p>
+<blockquote>Small B2B services firms decreased CRM spending last year as budgets tightened further.<span class="receipt-src"> — Receipt (Pricing Review (sample source), thread T01)</span></blockquote>
+</div>
+<h2>Disagreements (shown, not settled)</h2>
+<div class="disagree">
+<p>conflicting numbers: $29 vs $49</p>
+<p>The best CRM for a small B2B services firm costs $29 per user each month according to the guide. [s1, thread T01]</p>
+<p>The best CRM for a small B2B services firm costs $49 per user each month in the review. [s2, thread T01]</p>
+</div>
+<div class="disagree">
+<p>opposing direction of change</p>
+<p>Small B2B services firms increased CRM spending last year as pipelines grew larger. [s1, thread T01]</p>
+<p>Small B2B services firms decreased CRM spending last year as budgets tightened further. [s2, thread T01]</p>
+</div>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://example.com/crm">CRM Guide (sample source)</a> — https://example.com/crm</li>
+<li><a href="https://example.com/pricing">Pricing Review (sample source)</a> — https://example.com/pricing</li>
+</ul>
+<h2>Limits</h2>
+<div class="limits"><p>Limits: SwarmBrief assembles claims from the sources its threads read and quotes the passage each claim rests on. It does not guarantee a claim is true; a receipt shows where a claim came from, not that it is correct. Sources can be wrong, out of date, or disagree, and disagreements are shown rather than settled. Check the quoted passages before acting on a brief.</p></div>
+</div>
+</body>
+</html>
